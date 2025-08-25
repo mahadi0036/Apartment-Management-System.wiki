@@ -297,3 +297,80 @@ User clicks **"Logout"**.
 - Rules: Session clear logic  
 
 
+
+
+## 6. Assets
+
+This section lists the required resources (images, sounds, etc.) needed for the project.  
+The assets will be grouped by type for clarity.
+
+### 6.1 Images
+- **Logo**: Application/game logo (PNG, high resolution).
+- **Backgrounds**: 
+  - Home screen background  
+  - Gameplay screen background  
+  - Credits screen background  
+  - Loading screen background  
+- **Icons & Buttons**:
+  - Play button  
+  - Settings icon  
+  - Exit button  
+  - Pause button  
+  - Volume control icon  
+- **Characters/Avatars**:  
+  - Main character sprite  
+  - Enemy sprites (different variations)  
+  - NPC (non-player character) sprites  
+- **UI Elements**:
+  - Health bar  
+  - Mana/energy bar  
+  - Inventory icons  
+  - Popup/modal windows  
+- **Animations**:
+  - Character walk cycles  
+  - Explosion effects  
+  - Collectible item animations  
+
+### 6.2 Audio
+- **Background Music**:
+  - Main menu theme  
+  - Gameplay loop soundtrack  
+  - Victory theme  
+  - Game over theme  
+- **Sound Effects**:
+  - Button click sound  
+  - Success notification sound  
+  - Error/failure sound  
+  - Game over sound  
+  - Footsteps (walking/running)  
+  - Item pickup sound  
+  - Enemy hit sound  
+  - Level-up sound  
+
+### 6.3 Text & Fonts
+- **Fonts**:
+  - Title font (stylized for logo or headers)  
+  - Body font (readable for menus and UI)  
+  - Special fonts (e.g. for in-game signs, notes)  
+- **Text**:
+  - Tutorial/help text snippets  
+  - In-game dialogue scripts  
+  - Achievement descriptions  
+
+### 6.4 Other
+- **Particle Effects**:  
+  - Fire, smoke, magic effects  
+- **Shaders**:  
+  - Water shader  
+  - Lighting effects  
+- **3D Models** (if applicable):
+  - Characters  
+  - Environment props  
+- **Localization Files**:  
+  - Language translation data  
+- **Version Control Resources**:  
+  - README files for assets folder  
+  - Asset licensing information  
+- **Placeholder Assets**: Prototype or temporary images and sounds for testing  
+
+---

@@ -19,14 +19,14 @@
 •  Web Application (responsive for desktop, tablet, mobile)
 
 ## Visual Style:
-•  Clean, modern interface with a blue/white color scheme
-•  Intuitive icons and minimalistic design
-•  Role-based dashboards (customized for residents, secretaries, managers, security)
+ * Clean, modern interface with a blue/white color scheme
+ * Intuitive icons and minimalistic design
+ * Role-based dashboards (customized for residents, secretaries, managers, security)
 
 ## Audio Style:
-•  Subtle notification sounds (e.g., bell chime for alerts)
-•  Emergency alarms (siren for security alerts)
-•  No background music (professional and functional)
+ * Subtle notification sounds (e.g., bell chime for alerts)
+ * Emergency alarms (siren for security alerts)
+ * No background music (professional and functional)
 
 
 # 3. Project flow screens and flow

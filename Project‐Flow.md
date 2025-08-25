@@ -33,22 +33,23 @@
  
 
 Basic Screens:
-1.	### Homepage → ### Welcome, login/register options.
-2.	### Login/Register Screen → ### Residents register; secretary verifies; all actors can log in.
-3.	### Resident Dashboard → ### Bills, complaints, parking, event registration.
-4.	### Manager Dashboard → ### Assign service providers, track amenities, send announcements.
-5.	### Secretary Dashboard → ### Verify resident registration, create events.
-6.      ### Security Guard Dashboard → ### Emergency alerts, guest entry monitoring, violation reporting.
-7.	### Payment Screen → ### Online utility/service bill payments.
-8.	### Emergency Alert Screen → ### Real-time notifications.
-9.	### Closing/Logout Screen → ### User exits the system.
+1.	 **Homepage →**  Welcome, login/register options.
+2.	 **Login/Register Screen →**  Residents register; secretary verifies; all actors can log in.
+3.	 **Resident Dashboard →**  Bills, complaints, parking, event registration.
+4.	 **Manager Dashboard →**  Assign service providers, track amenities, send announcements.
+5.	** Secretary Dashboard →**  Verify resident registration, create events.
+6.       **Security Guard Dashboard →**  Emergency alerts, guest entry monitoring, violation reporting.
+7.	 **Payment Screen →**  Online utility/service bill payments.
+8.	 **Emergency Alert Screen →**  Real-time notifications.
+9.	 **Closing/Logout Screen →**  User exits the system.
 
 
-Flow Diagram
+# Flow Diagram
  
-<img width="250" height="250" alt=" Image Aug 25, 2025, 11_33_00 AM" src="https://github.com/user-attachments/assets/708273ed-bfb1-46b8-a70a-9b5f9e4afe15" />
+<img width="1250" height="831" alt="flow diagram" src="https://github.com/user-attachments/assets/50d2500c-1d9b-49fa-885e-adb15ec2d620" />
 
-Use Case Diagram
+
+# Use Case Diagram
  
 <img width="844" height="721" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/e1539cd9-4b3e-4fa8-be80-aeaa21e846be" />
 

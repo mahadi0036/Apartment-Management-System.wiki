@@ -138,31 +138,7 @@ Tabs:
 
 ---
 
-## 4.5 Navigation Map
 
-```mermaid
-flowchart TD
-    A[Homepage] -->|Login| B[Resident Dashboard]
-    A -->|Login| C[Manager Dashboard]
-    A -->|Login| D[Secretary Dashboard]
-    A -->|Login| E[Security Dashboard]
-
-    B --> B1[Bills]
-    B --> B2[Parking]
-    B --> B3[Complaints]
-    B --> B4[Events]
-
-    C --> C1[Service Requests]
-    C --> C2[Amenities]
-    C --> C3[Announcements]
-
-    D --> D1[Resident Verification]
-    D --> D2[Events]
-    D --> D3[Document Validation]
-
-    E --> E1[Guest Entry]
-    E --> E2[Emergency Alerts]
-    E --> E3[Parking Violations]
 
 
 

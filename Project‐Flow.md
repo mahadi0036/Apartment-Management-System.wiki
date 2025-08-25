@@ -33,15 +33,15 @@
  
 
 Basic Screens:
-1.	 **Homepage →**  Welcome, login/register options.
-2.	 **Login/Register Screen →**  Residents register; secretary verifies; all actors can log in.
-3.	 **Resident Dashboard →**  Bills, complaints, parking, event registration.
-4.	 **Manager Dashboard →**  Assign service providers, track amenities, send announcements.
-5.	** Secretary Dashboard →**  Verify resident registration, create events.
-6.       **Security Guard Dashboard →**  Emergency alerts, guest entry monitoring, violation reporting.
-7.	 **Payment Screen →**  Online utility/service bill payments.
-8.	 **Emergency Alert Screen →**  Real-time notifications.
-9.	 **Closing/Logout Screen →**  User exits the system.
+**1.**	 **Homepage →**  Welcome, login/register options.
+**2.**	 **Login/Register Screen →**  Residents register; secretary verifies; all actors can log in.
+**3.**	 **Resident Dashboard →**  Bills, complaints, parking, event registration.
+**4.**	 **Manager Dashboard →**  Assign service providers, track amenities, send announcements.
+**5.**	 **Secretary Dashboard →**  Verify resident registration, create events.
+**6. **  **Security Guard Dashboard →** Emergency alerts, guest entry monitoring, violation reporting.
+**7.**	 **Payment Screen →**  Online utility/service bill payments.
+**8.**	 **Emergency Alert Screen →**  Real-time notifications.
+**9.**	 **Closing/Logout Screen →**  User exits the system.
 
 
 # Flow Diagram

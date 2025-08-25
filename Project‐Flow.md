@@ -166,6 +166,158 @@ flowchart TD
 
 
 
+# Usage – Apartment Management System
+
+This section documents the primary user flows within the Apartment Management System.
+
+---
+
+## 🏠 Tenant Registration Flow
+
+**1. Trigger:**  
+A new user clicks the **"Register"** button on the homepage.
+
+**2. Process:**  
+- A registration form opens.  
+- The user selects the **"Tenant"** role.  
+- The user fills in details (Full Name, Email, Phone).  
+- The user creates a username and password.  
+- The user clicks **"Submit"**.  
+
+**3. Outcome:**  
+- ✅ **Success:** Registration successful, status set to *Pending Admin Approval*, confirmation email sent, admin notified.  
+- ❌ **Failure:** Duplicate email or missing field → error message shown.  
+
+**4. Required Assets:**  
+- Images: `registration_form.png`, `success_icon.png`  
+- Rules: Email validation, password strength rules  
+- Data: `User` table  
+
+---
+
+## 🏢 Apartment Booking / Availability Check Flow
+
+**1. Trigger:**  
+A logged-in tenant clicks **"Check Availability"**.
+
+**2. Process:**  
+- System displays available apartments.  
+- Tenant filters by floor, rent range, or size.  
+- Tenant clicks **"Book"** on a chosen apartment.  
+- A confirmation screen is displayed, tenant confirms.  
+
+**3. Outcome:**  
+- ✅ **Success:** Booking request submitted, status = *Pending Admin Approval*.  
+- ❌ **Failure:** Apartment already booked → error message shown.  
+
+**4. Required Assets:**  
+- Images: `apartment_list.png`, `booking_confirmation.png`  
+- Rules: Availability check logic  
+- Data: `Apartment` table, `Booking` table  
+
+---
+
+## 💳 Rent Payment Flow
+
+**1. Trigger:**  
+A logged-in tenant clicks **"Pay Rent"**.
+
+**2. Process:**  
+- Rent amount, due date, and breakdown are displayed.  
+- Tenant selects a payment method (Credit Card, bKash, Nagad).  
+- Tenant is redirected to secure payment gateway.  
+- Tenant confirms payment.  
+
+**3. Outcome:**  
+- ✅ **Success:** Payment successful, digital receipt generated, rent status updated to *Paid*, admin notified.  
+- ❌ **Failure:** Payment failed → error message, tenant retries with another method.  
+
+**4. Required Assets:**  
+- Images: `payment_page.png`, `payment_icons.png`  
+- Sounds: `payment_success.wav`  
+- Rules: Payment gateway API integration, receipt generation  
+
+---
+
+## 🔧 Maintenance Request Flow
+
+**1. Trigger:**  
+Tenant clicks **"Submit Maintenance Request"**.
+
+**2. Process:**  
+- A form opens with issue details.  
+- Tenant selects problem category (Plumbing, Electrical, etc.).  
+- Tenant writes a description.  
+- Tenant uploads optional images.  
+- Tenant clicks **"Submit"**.  
+
+**3. Outcome:**  
+- ✅ **Success:** Request submitted, unique tracking ID generated, confirmation shown, request in *Pending queue*, email sent.  
+- ❌ **Failure:** Missing required fields → errors highlighted, request not submitted.  
+
+**4. Required Assets:**  
+- Images: `maintenance_form.png`, `upload_icon.png`  
+- Rules: Form validation, notification rules, priority assignment  
+- Data: `Maintenance Request` table  
+
+---
+
+## 👩‍💼 Admin Approval Flow
+
+**1. Trigger:**  
+Admin checks **"Pending Requests"** in dashboard.
+
+**2. Process:**  
+- Admin reviews tenant registrations → Approve/Reject.  
+- Admin reviews booking requests → Approve/Reject.  
+- Admin reviews maintenance requests → Assign worker/Reject.  
+
+**3. Outcome:**  
+- ✅ **Success:** Status updated accordingly (*Approved, Rejected, In Progress*).  
+- ❌ **Failure:** System error → "Unable to process request".  
+
+**4. Required Assets:**  
+- Images: `admin_dashboard.png`, `approve_reject_icons.png`  
+- Rules: Approval workflow logic  
+
+---
+
+## 📢 Notice / Bulletin Board Update Flow
+
+**1. Trigger:**  
+Admin clicks **"Post Notice"**.
+
+**2. Process:**  
+- Admin writes title and content.  
+- Admin attaches optional files/images.  
+- Admin clicks **"Publish"**.  
+
+**3. Outcome:**  
+- ✅ **Success:** Notice posted, visible to all tenants.  
+- ❌ **Failure:** Empty title/content → error message.  
+
+**4. Required Assets:**  
+- Images: `notice_board.png`  
+- Data: `Notice` table  
+
+---
+
+## 🚪 User Logout Flow
+
+**1. Trigger:**  
+User clicks **"Logout"**.
+
+**2. Process:**  
+- System clears user session/token.  
+- User redirected to homepage.  
+
+**3. Outcome:**  
+- ✅ **Success:** User logged out successfully.  
+- ❌ **Failure:** Server error → "Logout Failed, Try Again".  
+
+**4. Required Assets:**  
+- Images: `logout_icon.png`  
+- Rules: Session clear logic  
 
 
 
